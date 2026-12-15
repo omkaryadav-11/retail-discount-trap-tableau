@@ -6,7 +6,7 @@
 
 # 
 
-# > \*\*Dashboard Preview:\*\* dashboard\_preview.png.png
+# > \*\*Dashboard Preview:\*\* dashboard\_preview.png
 
 # > \*\*Interactive Dashboard:\*\* \[View on Tableau Public](https://public.tableau.com/views/DiscountTrapdashboard/DiscountTrapDashboard?:language=en-GB\&:sid=\&:redirect=auth\&:display\_count=n\&:origin=viz\_share\_link)
 
